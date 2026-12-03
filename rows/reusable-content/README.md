@@ -57,7 +57,7 @@ rowsConfiguration : {
 }
 ```
 
-Visit the [Beefree SDK playground](https://developers.beefree.io/playground) to experiment more with the Custom Rows configuration, and visit the [Implement Custom Rows page](create/pre-build/implement-custom-rows.md) to learn more about integrating this feature within your application.
+Visit the [Implement Custom Rows page](create/pre-build/implement-custom-rows.md) to learn more about integrating this feature within your application.
 
 #### Hosted Saved Rows
 
