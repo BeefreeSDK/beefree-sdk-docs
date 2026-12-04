@@ -2,9 +2,7 @@
 
 ## Overview <a href="#overview" id="overview"></a>
 
-The Alternate Text Generation with AI AddOn enables host application end users to instantly generate alternate text for images using AI. This feature is only available for images.
-
-Visit the Alternate Text Generation with AI Knowledge Base article to learn more about the key benefits and use cases of this feature. Continue in this article to learn more about how to implement the Alternate Text Generation with AI AddOn in your host application.
+The Alternate Text Generation with AI AddOn (Azure AI Vision - Image Analysis) enables host application end users to instantly generate alternate text for images using AI. This feature is only available for images.
 
 ## Prerequisites <a href="#prerequisites" id="prerequisites"></a>
 

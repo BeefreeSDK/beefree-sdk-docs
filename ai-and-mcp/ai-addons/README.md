@@ -20,13 +20,13 @@ The Custom AI Writing Assistant AddOn enables host applications to integrate the
 
 [How do I enable the Custom AI Writing Assistant AddOn?](https://docs.beefree.io/beefree-sdk/ai-and-mcp/ai-writing-assistant/custom-ai-writing-assistant) | [Terms of Services](https://developers.beefree.io/terms-of-service)
 
-### Generate Alt Text with AI
+### Generate Alt Text with AI - Azure AI Vision
 
-Generate alt-text descriptions with the power of Computer Vision. Azure AI Vision is a unified service that offers innovative computer vision capabilities. Image analysis pulls from more than 10,000 concepts and objects to detect, and caption images.
+Generate alt-text descriptions with the power of Computer Vision. Azure AI Vision is a unified service that offers innovative computer vision capabilities. Image Analysis pulls from more than 10,000 concepts and objects to detect, and caption images.
 
 <figure><img src="../../.gitbook/assets/Azure.avif" alt=""><figcaption></figcaption></figure>
 
-[How do I enable the Azure AI Vision - Image Analysis AddOn?](https://app.gitbook.com/s/8c7XIQHfAtM23Dp3ozIC/ai-and-mcp) | [Azure Ai Vision FAQs](https://docs.beefree.io/beefree-sdk/addons/partner-addons/alternate-text-generation-with-ai#faqs) | [Data and Privacy](https://learn.microsoft.com/en-us/legal/cognitive-services/computer-vision/imageanalysis-data-privacy-security)
+[How do I enable the Azure AI Vision - Image Analysis AddOn?](https://app.gitbook.com/s/8c7XIQHfAtM23Dp3ozIC/ai-and-mcp) | [Azure AI Vision FAQs](https://docs.beefree.io/beefree-sdk/addons/partner-addons/alternate-text-generation-with-ai#faqs) | [Data and Privacy](https://learn.microsoft.com/en-us/legal/cognitive-services/computer-vision/imageanalysis-data-privacy-security)
 
 ### DeepL (AI-powered translation)
 
