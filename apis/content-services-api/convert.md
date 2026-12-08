@@ -102,7 +102,7 @@ The Page to Email endpoint transforms a JSON template designed for a web page in
 
 ## Simple to Full JSON
 
-This section discusses what the `/simple-to-full-json` endpoint is and how you can use it for AI-driven designs. Beefree SDK template JSON is long and includes many properties. For this reason, it does not provide the best structure for training AI models in workflows that include AI-driven design creation. Beefree SDK's [Simple schema](../../data-structures/simple-schema/) is a lightweight alternative that is optimized for training AI models. [Simple schema](../../data-structures/simple-schema/), which is several lines shorter than Beefree SDK's template JSON, is a great solution for AI-generated schemas. This endpoint accepts [Simple schema](../../data-structures/simple-schema/) as the body of the `POST` request, and returns the full Beefree SDK template JSON, which can then be loaded in the Beefree SDK editor for an end user to view and edit accordingly. There are many creative ways to use and implement this endpoint, because it provides a pathway to programmatically creating full Beefree SDK-compatible templates completely outside of the Beefree SDK builder.        &#x20;
+This section discusses what the `/simple-to-full-json` endpoint is and how you can use it to generate templates programmatically. Beefree SDK template JSON is long and includes many properties, which makes it a less practical format to generate or parse in code, including in AI-assisted workflows. Beefree SDK's [Simple Schema](../../data-structures/simple-schema/) is a lightweight alternative built for that purpose. Simple Schema, which is several lines shorter than Beefree SDK's template JSON, works well for programmatically generated schemas, whether assembled by your own code or by an AI model. This endpoint accepts Simple Schema as the body of the `POST` request, and returns the full Beefree SDK template JSON, which can then be loaded in the Beefree SDK editor for an end user to view and edit accordingly. There are many creative ways to use and implement this endpoint, because it provides a pathway to programmatically creating full Beefree SDK-compatible templates completely outside of the Beefree SDK builder.       &#x20;
 
 #### Request Parameters
 
@@ -181,7 +181,7 @@ The following table lists and describes **optional** object parameters nested wi
 | `preheader`   | string | ❌ No     | The preheader text for the email (if applicable).                |
 
 {% openapi-operation spec="simple-to-full-json" path="/v1/{collection}/simple-to-full-json" method="post" %}
-[OpenAPI simple-to-full-json](https://gitbook-x-prod-openapi.4401d86825a13bf607936cc3a9f3897a.r2.cloudflarestorage.com/raw/9cfe21ce15319f492d5c8677e6dceace21a4991dc1a3965f3f56d170861800aa.yaml?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=dce48141f43c0191a2ad043a6888781c%2F20250910%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20250910T191643Z&X-Amz-Expires=172800&X-Amz-Signature=9bbe5a986d4e9509e0f7648cf072f081d5dd13a3080f9b661b2142665a8fc399&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject)
+[OpenAPI simple-to-full-json](https://4401d86825a13bf607936cc3a9f3897a.r2.cloudflarestorage.com/gitbook-x-prod-openapi/raw/9cfe21ce15319f492d5c8677e6dceace21a4991dc1a3965f3f56d170861800aa.yaml?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=0cc7c3f440ca5fd44ab53362d4a69dfe%2F20261208%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261208T202719Z&X-Amz-Expires=172800&X-Amz-Signature=dbb07ed561eb23f45d58f4e1ee3b754ffb209fdd0f4d46ff3c301f4757d264dc&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject)
 {% endopenapi-operation %}
 
 ## Full to Simple JSON
@@ -224,7 +224,7 @@ The following request parameter is required to perform the Full to Simple API ca
 | `page` | JSON | Yes      | The full template structure in Beefree JSON format. This is the same structure returned by the builder or captured from its callbacks. |
 
 {% openapi-operation spec="full-to-simple-json" path="/v1/{collection}/full-to-simple-json" method="post" %}
-[OpenAPI full-to-simple-json](https://gitbook-x-prod-openapi.4401d86825a13bf607936cc3a9f3897a.r2.cloudflarestorage.com/raw/524b0b18fa179b21aeb410442dcdd42ed8fd9be16167676d8e72e1dc29219cf2.yaml?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=dce48141f43c0191a2ad043a6888781c%2F20250910%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20250910T191643Z&X-Amz-Expires=172800&X-Amz-Signature=0b62ded8b274d437528f6e8bef1bbc9dda790bace8dc8d89d2504c6af0683669&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject)
+[OpenAPI full-to-simple-json](https://4401d86825a13bf607936cc3a9f3897a.r2.cloudflarestorage.com/gitbook-x-prod-openapi/raw/524b0b18fa179b21aeb410442dcdd42ed8fd9be16167676d8e72e1dc29219cf2.yaml?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=0cc7c3f440ca5fd44ab53362d4a69dfe%2F20261208%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261208T202719Z&X-Amz-Expires=172800&X-Amz-Signature=191767464ad04daee9103464d70c34288b360ec3219791fbae65312ccd594d2c&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject)
 {% endopenapi-operation %}
 
 ### Full to Simple Limitations

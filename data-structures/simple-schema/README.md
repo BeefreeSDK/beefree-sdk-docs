@@ -1,5 +1,7 @@
 ---
-description: Learn more about how to use Beefree SDK's simple schema for AI-driven design.
+description: >-
+  Learn more about how to use Beefree SDK's Simple Schema for programmatic,
+  headless template creation.
 ---
 
 # Simple Schema

@@ -27,7 +27,6 @@ Beefree SDK includes the following features and more:
   * The <a href="ai-and-mcp/ai-co-pilot/" target="_blank">AI Co-Pilot</a>, a premade prompt-to-design agent
   * The <a href="ai-and-mcp/getting-started/" target="_blank">MCP Server</a> for custom agentic workflows
   * See <a href="ai-and-mcp/getting-started-with-ai-in-beefree-sdk.md" target="_blank">Getting started with AI in Beefree SDK</a> for the full breakdown
-* **AI-generated templates:** With both[ Simple Schema](data-structures/simple-schema/) and the [Convert endpoints](apis/content-services-api/convert.md#simple-to-full-json), you can build a custom AI-generated content creation experience (for assets such as emails, landing pages, or popups) for your end users.
 * **File manager:** A tool to [manage media assets](https://github.com/BeefreeSDK/beefree-sdk-docs/blob/main/broken-reference/README.md) (images, PDFs, and so on).
 * **Template catalog:** A design template catalog that integrates industry best practices to support end users in quickly getting across the finish line with their creations and achieving quick design wins.
 * **API offering:** Extend the functionality of any of the builders with our comprehensive [suite of APIs](https://github.com/BeefreeSDK/beefree-sdk-docs/blob/main/broken-reference/README.md).

@@ -2,7 +2,7 @@
 
 ## Simple to Full JSON
 
-This section discusses what the `/simple-to-full-json` endpoint is and how you can use it for AI-driven designs. This endpoint accepts [Simple schema](./) as the body of the `POST` request, and returns the full Beefree SDK template JSON, which can then be loaded in the Beefree SDK editor for an end user to view and edit accordingly. There are many creative ways to use and implement this endpoint, because it provides a pathway to programmatically creating full Beefree SDK-compatible templates completely outside of the Beefree SDK builder.        &#x20;
+This section discusses what the `/simple-to-full-json` endpoint is and how you can use it for programmatic, headless template creation. This endpoint accepts [Simple schema](./) as the body of the `POST` request, and returns the full Beefree SDK template JSON, which can then be loaded in the Beefree SDK editor for an end user to view and edit accordingly. There are many creative ways to use and implement this endpoint, because it provides a pathway to programmatically creating full Beefree SDK-compatible templates completely outside of the Beefree SDK builder.        &#x20;
 
 {% hint style="success" %}
 Reference the [Simple Schema GitHub repository](https://github.com/BeefreeSDK/beefree-sdk-simple-schema/tree/main) for more information.
