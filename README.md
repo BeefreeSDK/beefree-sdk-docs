@@ -22,8 +22,12 @@ Beefree SDK includes the following features and more:
 * **Email builder:** A [no-code email](visual-builders/email-builder.md) creation environment that helps end users quickly create beautiful emails. This environment supports your end users in following email creation best practices recommended by industry experts.
 * **Page builder:** A [no-code landing page](visual-builders/page-builder/) creation environment that empowers end users to build visually stunning landing pages. They can use a landing page as a link for a call-to-action (CTA) inside emails, to embed forms and capture information, or to create standalone pages.
 * **Popup builder:** The [popup builder is a no-code environment](visual-builders/popup-builder/) that provides end users with the tools they need to build compelling popups that capture attention.
+* **AI tools:** Beefree SDK offers three ways to add AI to your application:
+  * <a href="ai-and-mcp/ai-addons/" target="_blank">AI AddOns</a> for tasks like AI-assisted writing (including the AI Writing Assistant), alt text, and translation
+  * The <a href="ai-and-mcp/ai-co-pilot/" target="_blank">AI Co-Pilot</a>, a premade prompt-to-design agent
+  * The <a href="ai-and-mcp/getting-started/" target="_blank">MCP Server</a> for custom agentic workflows
+  * See <a href="ai-and-mcp/getting-started-with-ai-in-beefree-sdk.md" target="_blank">Getting started with AI in Beefree SDK</a> for the full breakdown
 * **AI-generated templates:** With both[ Simple Schema](data-structures/simple-schema/) and the [Convert endpoints](apis/content-services-api/convert.md#simple-to-full-json), you can build a custom AI-generated content creation experience (for assets such as emails, landing pages, or popups) for your end users.
-* **AI Writing Assistant:** A helpful AI assistant to help end users write their design content.
 * **File manager:** A tool to [manage media assets](https://github.com/BeefreeSDK/beefree-sdk-docs/blob/main/broken-reference/README.md) (images, PDFs, and so on).
 * **Template catalog:** A design template catalog that integrates industry best practices to support end users in quickly getting across the finish line with their creations and achieving quick design wins.
 * **API offering:** Extend the functionality of any of the builders with our comprehensive [suite of APIs](https://github.com/BeefreeSDK/beefree-sdk-docs/blob/main/broken-reference/README.md).
