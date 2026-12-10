@@ -90,10 +90,6 @@ Reference the following related topics to learn more about customizing your appl
 
 ### Regenerate Client Secrets
 
-{% hint style="info" %}
-This feature applies to paid plan types.
-{% endhint %}
-
 Inside the Beefree Developer Console, you have the option to **regenerate** the Client Secret for your application. To regenerate your application's Client Secret, take the following steps:
 
 1. Log in to the [Beefree SDK Console](https://developers.beefree.io/login?next=/subscriptions/).

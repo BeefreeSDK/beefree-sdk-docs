@@ -43,7 +43,7 @@
   * [Setting layout and size](visual-builders/popup-builder/setting-layout-and-size/README.md)
     * [Advanced settings](visual-builders/popup-builder/setting-layout-and-size/advanced-settings.md)
 
-## AI & MCP
+## <i class="fa-sparkles">:sparkles:</i> AI & MCP
 
 * [Getting started with AI in Beefree SDK](ai-and-mcp/getting-started-with-ai-in-beefree-sdk.md)
 * [AI AddOns](ai-and-mcp/ai-addons/README.md)
