@@ -50,6 +50,19 @@ Take the following steps to switch providers:
 | --------------------------------------------------- | ---------------------------------------------------------------------------------------------- | --------------------------------------------------- |
 | <ul><li>Name</li><li>API Key</li><li>Type</li></ul> | <ul><li>Name</li><li>API Key</li><li>URL Provider</li><li>Deployment ID</li><li>Type</li></ul> | <ul><li>Name</li><li>API Key</li><li>Type</li></ul> |
 
+#### **OpenAI API key permissions**
+
+When creating the API key for OpenAI, use a restricted key with the following permissions:
+
+| Permission                                     | Access  |
+| ---------------------------------------------- | ------- |
+| List Models                                    | Read    |
+| Chat Completions (`POST /v1/chat/completions`) | Request |
+
+Set all other permissions to **None**, including Assistants, Threads, Files, and Responses.
+
+We also recommend setting a spend limit on the key, scaled to your expected usage. See OpenAI's [spend limits guide](https://developers.openai.com/api/docs/guides/spend-limits) for setup instructions.
+
 #### Manage Providers
 
 You can also manage your existing providers within the Developer Console. By taking the same steps mentioned in the [Switch Providers section](./#switch-providers) and navigating to your application's AddOns, you can manage your configured providers.
